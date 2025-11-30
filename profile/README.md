@@ -1,8 +1,11 @@
-## 🍭 Introduction
 <div align="center">
-<a href="https://dalcoomi.com">➡ 서비스 바로가기
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Single+Day&size=30&duration=3000&pause=1000&color=11ABFF&center=true&vCenter=true&width=500&lines=개인과+그룹을+위한+AI+가계부+서비스" />
+  
+### [👉 dalcoomi.com](https://dalcoomi.com)
 </div>
 
+<!--
 ## 🍭 Contributor
 <table>
   <tr>
